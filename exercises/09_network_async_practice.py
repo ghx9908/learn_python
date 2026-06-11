@@ -7,7 +7,7 @@ from urllib.request import urlopen
 
 def fetch_example_title():
     try:
-        with urlopen("https://example.com", timeout=10) as response:
+        with urlopen("http://localhost:8090/#/login", timeout=10) as response:
             html = response.read().decode("utf-8")
     except URLError as error:
         return f"请求失败：{error}"
