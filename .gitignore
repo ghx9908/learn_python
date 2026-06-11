@@ -2,3 +2,6 @@
 __pycache__/
 *.pyc
 .DS_Store
+demo/output/
+demo/practical/
+demo/data_analysis/
